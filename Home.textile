@@ -1,1 +1,1 @@
-The Bucardo wiki lives at: http://bucardo.org/wiki/Bucardo
+The Bucardo wiki lives at: <a href="http://bucardo.org/wiki/Bucardo">http://bucardo.org/wiki/Bucardo</a>
